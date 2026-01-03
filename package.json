@@ -1,18 +1,21 @@
+
+
 {
   "name": "bookstore",
   "version": "1.0.0",
   "type": "module",
-  "description": "mern project ",
+  "description": "mern project",
   "main": "index.js",
   "scripts": {
-    "start": "node server",
-    "dev": "nodemon index.js",
-    "vercel-build": "npm run build"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
   "author": "NADIM",
   "license": "ISC",
+  "engines": {
+    "node": "20.x"
+  },
   "dependencies": {
-    "bcrypt": "^6.0.0",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
